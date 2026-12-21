@@ -987,8 +987,5 @@ var x=Math.floor(Math.max(0,S.e.t-now)/1000),b=cdIst(S.e.t);$('#d').textContent=
 sb.textContent=S.st==='today'?cdWhen(S.e.t)+' \u00b7 '+S.e.n:'until '+S.e.n+' begins on '+b.getUTCDate()+' '+cdMO[b.getUTCMonth()]+' '+b.getUTCFullYear()}tick();setInterval(tick,1000);
 })();
 </script>
-<script>/* fullscreen on the first tap, on phones that allow it */
-addEventListener('click',function f(){removeEventListener('click',f,true);var d=document.documentElement,r=d.requestFullscreen||d.webkitRequestFullscreen;
-if(r&&matchMedia('(pointer:coarse)').matches){try{var p=r.call(d,{navigationUI:'hide'});p&&p.catch&&p.catch(function(){})}catch(e){}}},true);</script>
 </body>
 </html>
