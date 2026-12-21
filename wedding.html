@@ -387,5 +387,9 @@ var cu=document.getElementById('curtain');if(cu&&window.MutationObserver)new Mut
 addEventListener('message',function(e){var d=e.data;if(d&&d.t==='wv-song'){var v=document.getElementById('reveal'),mb=document.getElementById('mute');if(mb)mb.style.display='none';if(v){v.muted=true;v.volume=0;try{Object.defineProperty(v,'muted',{get:function(){return true},set:function(){}})}catch(_){}}}});
 })();
 </script>
+<style>.lt{position:fixed;top:0;bottom:0;z-index:9999;pointer-events:none}</style>
+<div class="lt" style="left:11px;border-left:2px dashed #e8c066;opacity:.5"></div>
+<div class="lt" style="left:10px;width:4px;border-radius:2px;opacity:.9;background:linear-gradient(#d9a93f,#ffeaa8)"></div>
+<div class="lt" style="left:9px;width:6px;height:30px;bottom:auto;top:calc(100% - 30px);border-radius:3px;background:linear-gradient(90deg,#999,#fff,#888);box-shadow:0 0 8px #e8c066"></div>
 </body>
 </html>
